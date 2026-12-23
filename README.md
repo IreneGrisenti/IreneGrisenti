@@ -10,18 +10,19 @@ The two have more in common than you'd think: both are about finding useful info
 I'm living in Sweden, but I'm originally from Italy, where I spent 25 years taking sunlight for granted.
 
 I'm currently doing my **data science internship at StickerApp AB**, where the focus is on business customers.  
-My job is to catalogue them properly: modeling the data, cleaning it up and enriching it with information from other sources.
+My job is to catalogue them properly but they don't always make it obvious. So far this has involved:
+- cleaning, modeling and enriching order data
+- studying what business customers buy and what might bring them back
+- building predictive models, a polite form of fortune telling
+- turning it all into something marketing and sales can actually use
 
-The final purpose of the collection is still being appraised, but the candidates are:
-- predicting customer behavior
-- giving sales a tool to decide who to reach out to
-- identifying new customers who look like the best ones we already have
+The list is still growing, together with my coffee intake and my token usage.
 
 ## Processing Tools 
 
 **Languages**: Python, SQL, R, Italian, English, Swedish  
 **Libraries**: Pandas, NumPy, Scikit-learn, TensorFlow, Pandera, Matplotlib, Seaborn, Internet Archive and YouTube  
-**Tools**: Jupyter, Git, GitHub, Docker, Power BI, Rstudio, Label Studio, Patience and Determination   
+**Tools**: Jupyter, Git, GitHub, Docker, Power BI, Rstudio, Label Studio, BigQuery, ClaudeCode, prompt engineering,Patience and Determination   
 
 ## Collection highlights
 
